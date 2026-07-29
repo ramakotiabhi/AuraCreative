@@ -1,0 +1,6 @@
+{
+  "name": "AuraCreative AI Studio",
+  "description": "Enterprise AI Creative Suite & Storytelling Partner powered by IBM watsonx.ai, Granite models & Gemini API with real-time cloud observability and end-to-end security.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
