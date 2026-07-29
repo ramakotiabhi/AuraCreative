@@ -8,8 +8,8 @@
 
 ## 🔗 Live Application Links
 
-- **Live Production Application URL**: [https://ais-pre-pjbaaet6ekrxr6lb4s64qh-916759182155.asia-east1.run.app](https://ais-pre-pjbaaet6ekrxr6lb4s64qh-916759182155.asia-east1.run.app)
-- **Development & Live Sandbox Preview**: [https://ais-dev-pjbaaet6ekrxr6lb4s64qh-916759182155.asia-east1.run.app](https://ais-dev-pjbaaet6ekrxr6lb4s64qh-916759182155.asia-east1.run.app)
+- **Live Production Application URL**: (https://auracreative.onrender.com/)
+
 
 ---
 
